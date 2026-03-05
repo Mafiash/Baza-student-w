@@ -1,0 +1,521 @@
+\doxysection{Dokumentacja pliku Desktop/\+Projekcik/main.cpp}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{Desktop/Projekcik/main.cpp@{Desktop/Projekcik/main.cpp}}
+{\ttfamily \#include "{}Header.\+h"{}}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include $<$iomanip$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$algorithm$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$list$>$}\newline
+{\ttfamily \#include $<$iterator$>$}\newline
+{\ttfamily \#include $<$cctype$>$}\newline
+{\ttfamily \#include $<$stdexcept$>$}\newline
+{\ttfamily \#include $<$cmath$>$}\newline
+\doxysubsubsection*{Funkcje}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{main_8cpp_a25e4c934fd582eb272c196a19d7cbcca}{odczyt}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]}, vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy)
+\begin{DoxyCompactList}\small\item\em Funkcja odczytujaca dane z wiersza polecen. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a8039f98ab790679e9da983be7bf81f6c}{wczytaj}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, string file\+Name)
+\begin{DoxyCompactList}\small\item\em Funkcja wczytujaca dane z pliku tekstowego do struktur danych. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8cpp_a49124e4cdd41577da7dba28fd57765de}{wyswietl}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy)
+\begin{DoxyCompactList}\small\item\em Funkcja wyswietlajaca informacje o grupach i studentach. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a3e189fdbd3658d21446b1598fce18cef}{raport\+Grup}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, const string \&numer\+Grupy)
+\begin{DoxyCompactList}\small\item\em Funkcja generujaca raport dla danej grupy na podstawie numeru grupy. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a1929e743131bdeb3ec0da31c9b1e003e}{porownaj}} (const pair$<$ float, \mbox{\hyperlink{struct_student}{Student}} $>$ \&a, const pair$<$ float, \mbox{\hyperlink{struct_student}{Student}} $>$ \&b)
+\begin{DoxyCompactList}\small\item\em Funkcja porownujaca pary (srednia ocen, student) na podstawie sredniej oceny. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a5c8705f8d4242bffeb0e41ae9ab5136f}{raport\+Student}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, vector$<$ \mbox{\hyperlink{struct_student}{Student}} $>$ \&studenci, string imie, string nazwisko)
+\begin{DoxyCompactList}\small\item\em Funkcja generujaca raport dla danego studenta na podstawie imienia i nazwiska. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a544efee98b0691dddae0e6bcbc5f690d}{raport\+Przedmiot}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, string przedmiot)
+\begin{DoxyCompactList}\small\item\em Funkcja generujaca raport dla danego przedmiotu we wszystkich grupach. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a83668c22ffa1069bd43ba5829e9ee964}{dodaj\+Studenta}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, string imie, string nazwisko, const string \&numer\+Grupy)
+\begin{DoxyCompactList}\small\item\em Dodaje nowego studenta do grupy. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a9b300ec13999c4b9a79a2dcac223c5fd}{usun\+Studenta}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, string imie, string nazwisko)
+\begin{DoxyCompactList}\small\item\em Funkcja usuwajaca studenta z grupy. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a5d6386948ed255221b32530569b915c7}{dodaj\+Ocene}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, const string \&imie, const string \&nazwisko, const string \&przedmiot, const string \&ocenka)
+\begin{DoxyCompactList}\small\item\em Funkcja dodajaca ocene studentowi z danego przedmiotu. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a2050b8fa71840d6f0a5b5c8e42166d32}{usun\+Ocene}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, string imie, string nazwisko, string przedmiot, const string \&ocenka)
+\begin{DoxyCompactList}\small\item\em Funkcja usuwajaca ocene studentowi z danego przedmiotu. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a7d47b14398196b2946c4ee21cd91cd5d}{edytuj\+Ocene}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, const string \&imie, const string \&nazwisko, const string \&przedmiot, const string \&stara\+Ocena\+Str, const string \&nowa\+Ocena\+Str)
+\begin{DoxyCompactList}\small\item\em Funkcja edytujaca ocene studenta z danego przedmiotu. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{main_8cpp_ae7d04c1fb98ec596a03dd90e498964c8}{przenies\+Studenta}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, int nr\+GrupyZ, int nr\+Grupy\+Do, const string \&imie, const string \&nazwisko)
+\begin{DoxyCompactList}\small\item\em Funkcja przenoszaca studenta z jednej grupy do drugiej. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a492bc0c2fcd0f84c608a4e0fcbc40345}{dodaj\+Grupe}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, const string \&imie, const string \&nazwisko, const string \&numer\+GrupyZ)
+\begin{DoxyCompactList}\small\item\em Funkcja dodajaca nowa grupe, przedmioty oraz studenta. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a4676e6e87a8bb64680261745678b8a74}{usun\+Grupe}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, const string \&numer\+Grupy)
+\begin{DoxyCompactList}\small\item\em Funkcja usuwajaca grupe z listy grup oraz przenoszaca studentow do innych grup. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a7c39f1e751ee0bf19778b7307586c49f}{operator==}} (const \mbox{\hyperlink{struct_student}{Student}} \&s1, const \mbox{\hyperlink{struct_student}{Student}} \&s2)
+\begin{DoxyCompactList}\small\item\em Funkcja porownujaca dwa obiekty \doxylink{struct_student}{Student}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a54af4c3557d307fc14f0f3a0ad946109}{podsumowanie\+Semestru}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy)
+\begin{DoxyCompactList}\small\item\em Funkcja podsumowujaca semestr, usuwajaca studentow z grupy na podstawie kryteriow. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_acb2dae3b6f31b82695d017d08028251d}{wyrownaj\+Liczbe\+Grup}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy)
+\begin{DoxyCompactList}\small\item\em Funkcja wyrowujaca liczbe grup w zaleznosci od liczby studentow. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{main_8cpp_a1b0dc0f87d0058d41f2a31ae47a32dd5}{zapis}} (vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&grupy, string nazwa\+Pliku)
+\begin{DoxyCompactList}\small\item\em Funkcja zapisujaca zmiany w grupach do pliku. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}{main}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
+\begin{DoxyCompactList}\small\item\em Funkcja main zawierajaca menu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Dokumentacja funkcji}
+\Hypertarget{main_8cpp_a492bc0c2fcd0f84c608a4e0fcbc40345}\label{main_8cpp_a492bc0c2fcd0f84c608a4e0fcbc40345} 
+\index{main.cpp@{main.cpp}!dodajGrupe@{dodajGrupe}}
+\index{dodajGrupe@{dodajGrupe}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{dodajGrupe()}{dodajGrupe()}}
+{\footnotesize\ttfamily bool dodaj\+Grupe (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{const string \&}]{imie,  }\item[{const string \&}]{nazwisko,  }\item[{const string \&}]{numer\+GrupyZ }\end{DoxyParamCaption})}
+
+
+
+Funkcja dodajaca nowa grupe, przedmioty oraz studenta. 
+
+Funkcja dodaje nowa grupe o numerze kolejnym po ostatniej istniejacej grupie, jesli takowa istnieje, lub o numerze 1, jesli nie ma zadnych grup. Do nowej grupy zostaja skopiowane przedmioty z istniejacej grupy o numerze {\ttfamily numer\+Grupy}. Nastepnie dodawany jest nowy student o podanym imieniu i nazwisku.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em imie} & Imie nowego studenta. \\
+\hline
+{\em nazwisko} & Nazwisko nowego studenta. \\
+\hline
+{\em numer\+Grupy} & Numer grupy, z ktorej maja byc skopiowane przedmioty do nowej grupy. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli operacja dodawania zakonczyla sie sukcesem, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a5d6386948ed255221b32530569b915c7}\label{main_8cpp_a5d6386948ed255221b32530569b915c7} 
+\index{main.cpp@{main.cpp}!dodajOcene@{dodajOcene}}
+\index{dodajOcene@{dodajOcene}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{dodajOcene()}{dodajOcene()}}
+{\footnotesize\ttfamily bool dodaj\+Ocene (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{const string \&}]{imie,  }\item[{const string \&}]{nazwisko,  }\item[{const string \&}]{przedmiot,  }\item[{const string \&}]{ocenka }\end{DoxyParamCaption})}
+
+
+
+Funkcja dodajaca ocene studentowi z danego przedmiotu. 
+
+Funkcja dodaje ocene studentowi o podanym imieniu i nazwisku z danego przedmiotu.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em imie} & Imie studenta, ktoremu ma byc dodana ocena. \\
+\hline
+{\em nazwisko} & Nazwisko studenta, ktoremu ma byc dodana ocena. \\
+\hline
+{\em przedmiot} & Nazwa przedmiotu, do ktorego ma byc dodana ocena. \\
+\hline
+{\em ocenka} & Ocena do dodania. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli ocena zostala pomyslnie dodana, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a83668c22ffa1069bd43ba5829e9ee964}\label{main_8cpp_a83668c22ffa1069bd43ba5829e9ee964} 
+\index{main.cpp@{main.cpp}!dodajStudenta@{dodajStudenta}}
+\index{dodajStudenta@{dodajStudenta}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{dodajStudenta()}{dodajStudenta()}}
+{\footnotesize\ttfamily bool dodaj\+Studenta (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{string}]{imie,  }\item[{string}]{nazwisko,  }\item[{const string \&}]{numer\+Grupy }\end{DoxyParamCaption})}
+
+
+
+Dodaje nowego studenta do grupy. 
+
+Funkcja dodaje nowego studenta do grupy o podanym numerze. Sprawdza, czy grupa istnieje oraz czy nie jest pelna. Jesli student o podanym imieniu i nazwisku juz istnieje w grupie, nie zostanie dodany.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor grup, do ktorego dodawany bedzie student. \\
+\hline
+{\em imie} & Imie dodawanego studenta. \\
+\hline
+{\em nazwisko} & Nazwisko dodawanego studenta. \\
+\hline
+{\em numer\+Grupy} & Numer grupy, do ktorej dodawany bedzie student. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli dodanie studenta powiodlo sie, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a7d47b14398196b2946c4ee21cd91cd5d}\label{main_8cpp_a7d47b14398196b2946c4ee21cd91cd5d} 
+\index{main.cpp@{main.cpp}!edytujOcene@{edytujOcene}}
+\index{edytujOcene@{edytujOcene}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{edytujOcene()}{edytujOcene()}}
+{\footnotesize\ttfamily bool edytuj\+Ocene (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{const string \&}]{imie,  }\item[{const string \&}]{nazwisko,  }\item[{const string \&}]{przedmiot,  }\item[{const string \&}]{stara\+Ocena\+Str,  }\item[{const string \&}]{nowa\+Ocena\+Str }\end{DoxyParamCaption})}
+
+
+
+Funkcja edytujaca ocene studenta z danego przedmiotu. 
+
+Funkcja zmienia ocene studenta o podanym imieniu i nazwisku z danego przedmiotu z wartosci starej na wartosc nowa.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em imie} & Imie studenta, ktorego ocena ma byc zmieniona. \\
+\hline
+{\em nazwisko} & Nazwisko studenta, ktorego ocena ma byc zmieniona. \\
+\hline
+{\em przedmiot} & Nazwa przedmiotu, z ktorego ma byc zmieniona ocena. \\
+\hline
+{\em stara\+Ocena\+Str} & Ocena do zmiany. \\
+\hline
+{\em nowa\+Ocena\+Str} & Nowa wartosc oceny. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli ocena zostala pomyslnie zmieniona, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}\label{main_8cpp_a0ddf1224851353fc92bfbff6f499fa97} 
+\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char \texorpdfstring{$\ast$}{*}}]{argv\mbox{[}$\,$\mbox{]} }\end{DoxyParamCaption})}
+
+
+
+Funkcja main zawierajaca menu. 
+
+Funkcja po prawidlowym odczytaniu pliku wyswietla opcje wyboru do roznych opcji i wywoluje wybrana funkcje \begin{DoxyReturn}{Zwraca}
+true jesli odczyt powiodl sie, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a25e4c934fd582eb272c196a19d7cbcca}\label{main_8cpp_a25e4c934fd582eb272c196a19d7cbcca} 
+\index{main.cpp@{main.cpp}!odczyt@{odczyt}}
+\index{odczyt@{odczyt}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{odczyt()}{odczyt()}}
+{\footnotesize\ttfamily bool odczyt (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char \texorpdfstring{$\ast$}{*}}]{argv\mbox{[}$\,$\mbox{]},  }\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy }\end{DoxyParamCaption})}
+
+
+
+Funkcja odczytujaca dane z wiersza polecen. 
+
+Funkzja prawdza rowniez, czy plik zostal poprawnie otwarty.
+
+
+\begin{DoxyParams}{Parametry}
+{\em argc} & Liczba argumentow wiersza polecen. \\
+\hline
+{\em argv} & Tablica zawierajaca argumenty wiersza polecen. \\
+\hline
+{\em grupy} & Wektor grup, do ktorego wczytane zostana dane. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli wczytanie danych powiodlo sie, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a7c39f1e751ee0bf19778b7307586c49f}\label{main_8cpp_a7c39f1e751ee0bf19778b7307586c49f} 
+\index{main.cpp@{main.cpp}!operator==@{operator==}}
+\index{operator==@{operator==}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{operator==()}{operator==()}}
+{\footnotesize\ttfamily bool operator== (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{struct_student}{Student}} \&}]{s1,  }\item[{const \mbox{\hyperlink{struct_student}{Student}} \&}]{s2 }\end{DoxyParamCaption})}
+
+
+
+Funkcja porownujaca dwa obiekty \doxylink{struct_student}{Student}. 
+
+Funkcja porownuje dwa obiekty \doxylink{struct_student}{Student} pod katem rownosci ich pol imie i nazwisko.
+
+
+\begin{DoxyParams}{Parametry}
+{\em s1} & Pierwszy obiekt \doxylink{struct_student}{Student} do porownania. \\
+\hline
+{\em s2} & Drugi obiekt \doxylink{struct_student}{Student} do porownania. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli obiekty sa identyczne pod wzgledem imienia i nazwiska, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a54af4c3557d307fc14f0f3a0ad946109}\label{main_8cpp_a54af4c3557d307fc14f0f3a0ad946109} 
+\index{main.cpp@{main.cpp}!podsumowanieSemestru@{podsumowanieSemestru}}
+\index{podsumowanieSemestru@{podsumowanieSemestru}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{podsumowanieSemestru()}{podsumowanieSemestru()}}
+{\footnotesize\ttfamily bool podsumowanie\+Semestru (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy }\end{DoxyParamCaption})}
+
+
+
+Funkcja podsumowujaca semestr, usuwajaca studentow z grupy na podstawie kryteriow. 
+
+Funkcja iteruje przez wszystkie grupy w wektorze grup, analizujac oceny studentow. Jesli student nie ma ocen z danego przedmiotu lub jego srednia ocen jest mniejsza niz 3.\+0, zostaje usuniety z grupy.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor grup, ktorych semestr ma zostac podsumowany. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+Zwraca true, jesli operacja zakonczyla sie sukcesem, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a1929e743131bdeb3ec0da31c9b1e003e}\label{main_8cpp_a1929e743131bdeb3ec0da31c9b1e003e} 
+\index{main.cpp@{main.cpp}!porownaj@{porownaj}}
+\index{porownaj@{porownaj}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{porownaj()}{porownaj()}}
+{\footnotesize\ttfamily bool porownaj (\begin{DoxyParamCaption}\item[{const pair$<$ float, \mbox{\hyperlink{struct_student}{Student}} $>$ \&}]{a,  }\item[{const pair$<$ float, \mbox{\hyperlink{struct_student}{Student}} $>$ \&}]{b }\end{DoxyParamCaption})}
+
+
+
+Funkcja porownujaca pary (srednia ocen, student) na podstawie sredniej oceny. 
+
+Porownuje dwie pary na podstawie sredniej oceny.
+
+
+\begin{DoxyParams}{Parametry}
+{\em a} & Pierwsza para do porownania. \\
+\hline
+{\em b} & Druga para do porownania. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli srednia ocena pary \textquotesingle{}a\textquotesingle{} jest wieksza niz srednia ocena pary \textquotesingle{}b\textquotesingle{}, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_ae7d04c1fb98ec596a03dd90e498964c8}\label{main_8cpp_ae7d04c1fb98ec596a03dd90e498964c8} 
+\index{main.cpp@{main.cpp}!przeniesStudenta@{przeniesStudenta}}
+\index{przeniesStudenta@{przeniesStudenta}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{przeniesStudenta()}{przeniesStudenta()}}
+{\footnotesize\ttfamily void przenies\+Studenta (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{int}]{nr\+GrupyZ,  }\item[{int}]{nr\+Grupy\+Do,  }\item[{const string \&}]{imie,  }\item[{const string \&}]{nazwisko }\end{DoxyParamCaption})}
+
+
+
+Funkcja przenoszaca studenta z jednej grupy do drugiej. 
+
+Funkcja przenosi studenta o podanym imieniu i nazwisku z jednej grupy o numerze {\ttfamily nr\+GrupyZ} do drugiej grupy o numerze {\ttfamily nr\+Grupy\+Do}.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em nr\+GrupyZ} & Numer grupy, z ktorej ma byc przeniesiony student. \\
+\hline
+{\em nr\+Grupy\+Do} & Numer grupy, do ktorej ma byc przeniesiony student. \\
+\hline
+{\em imie} & Imie studenta do przeniesienia. \\
+\hline
+{\em nazwisko} & Nazwisko studenta do przeniesienia. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8cpp_a3e189fdbd3658d21446b1598fce18cef}\label{main_8cpp_a3e189fdbd3658d21446b1598fce18cef} 
+\index{main.cpp@{main.cpp}!raportGrup@{raportGrup}}
+\index{raportGrup@{raportGrup}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{raportGrup()}{raportGrup()}}
+{\footnotesize\ttfamily bool raport\+Grup (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{const string \&}]{numer\+Grupy }\end{DoxyParamCaption})}
+
+
+
+Funkcja generujaca raport dla danej grupy na podstawie numeru grupy. 
+
+Funkcja generuje raport zawierajacy informacje o liczbie studentow w grupie, srednich ocenach z przedmiotow w grupie, srednich ocenach studentow w grupie oraz studentcie z najwyzsza srednia ocen.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor grup, w ktorym bedzie wyszukiwana grupa do wygenerowania raportu. \\
+\hline
+{\em numer\+Grupy} & Numer grupy, dla ktorej ma zostac wygenerowany raport. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+Wartosc true, jesli raport zostal wygenerowany poprawnie, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a544efee98b0691dddae0e6bcbc5f690d}\label{main_8cpp_a544efee98b0691dddae0e6bcbc5f690d} 
+\index{main.cpp@{main.cpp}!raportPrzedmiot@{raportPrzedmiot}}
+\index{raportPrzedmiot@{raportPrzedmiot}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{raportPrzedmiot()}{raportPrzedmiot()}}
+{\footnotesize\ttfamily bool raport\+Przedmiot (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{string}]{przedmiot }\end{DoxyParamCaption})}
+
+
+
+Funkcja generujaca raport dla danego przedmiotu we wszystkich grupach. 
+
+Generuje raport zawierajacy informacje o danym przedmiocie w kazdej z grup\+: numer grupy, srednia ocen, maksymalna ocene oraz minimalna ocene. Oblicza rowniez srednia ocen ogolna z danego przedmiotu.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em przedmiot} & Nazwa przedmiotu, dla ktorego ma zostac wygenerowany raport. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli raport zostal wygenerowany pomyslnie, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a5c8705f8d4242bffeb0e41ae9ab5136f}\label{main_8cpp_a5c8705f8d4242bffeb0e41ae9ab5136f} 
+\index{main.cpp@{main.cpp}!raportStudent@{raportStudent}}
+\index{raportStudent@{raportStudent}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{raportStudent()}{raportStudent()}}
+{\footnotesize\ttfamily bool raport\+Student (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{vector$<$ \mbox{\hyperlink{struct_student}{Student}} $>$ \&}]{studenci,  }\item[{string}]{imie,  }\item[{string}]{nazwisko }\end{DoxyParamCaption})}
+
+
+
+Funkcja generujaca raport dla danego studenta na podstawie imienia i nazwiska. 
+
+Generuje raport zawierajacy informacje o studencie\+: imie, nazwisko, numer grupy, oceny z poszczegolnych przedmiotow, srednia ocen studenta oraz jego pozycje w grupie pod wzgledem sredniej oceny.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em studenci} & Wektor zawierajacy wszystkich studentow. \\
+\hline
+{\em imie} & Imie studenta. \\
+\hline
+{\em nazwisko} & Nazwisko studenta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli raport zostal wygenerowany pomyslnie, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a4676e6e87a8bb64680261745678b8a74}\label{main_8cpp_a4676e6e87a8bb64680261745678b8a74} 
+\index{main.cpp@{main.cpp}!usunGrupe@{usunGrupe}}
+\index{usunGrupe@{usunGrupe}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{usunGrupe()}{usunGrupe()}}
+{\footnotesize\ttfamily bool usun\+Grupe (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{const string \&}]{numer\+Grupy }\end{DoxyParamCaption})}
+
+
+
+Funkcja usuwajaca grupe z listy grup oraz przenoszaca studentow do innych grup. 
+
+Funkcja usuwa grupe o numerze podanym przez uzytkownika z listy grup. Nastepnie przenosi wszystkich studentow z usunietej grupy do innych grup, ktore maja dostepne miejsca.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em numer\+Grupy} & Numer grupy, ktora uzytkownik chce usunac. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli operacja usuwania zakonczyla sie sukcesem, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a2050b8fa71840d6f0a5b5c8e42166d32}\label{main_8cpp_a2050b8fa71840d6f0a5b5c8e42166d32} 
+\index{main.cpp@{main.cpp}!usunOcene@{usunOcene}}
+\index{usunOcene@{usunOcene}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{usunOcene()}{usunOcene()}}
+{\footnotesize\ttfamily bool usun\+Ocene (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{string}]{imie,  }\item[{string}]{nazwisko,  }\item[{string}]{przedmiot,  }\item[{const string \&}]{ocenka }\end{DoxyParamCaption})}
+
+
+
+Funkcja usuwajaca ocene studentowi z danego przedmiotu. 
+
+Funkcja usuwa ocene studentowi o podanym imieniu i nazwisku z danego przedmiotu.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em imie} & Imie studenta, ktorego ocena ma byc usunieta. \\
+\hline
+{\em nazwisko} & Nazwisko studenta, ktorego ocena ma byc usunieta. \\
+\hline
+{\em przedmiot} & Nazwa przedmiotu, z ktorego ma byc usunieta ocena. \\
+\hline
+{\em ocenka} & Ocena do usuniecia. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli ocena zostala pomyslnie usunieta, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a9b300ec13999c4b9a79a2dcac223c5fd}\label{main_8cpp_a9b300ec13999c4b9a79a2dcac223c5fd} 
+\index{main.cpp@{main.cpp}!usunStudenta@{usunStudenta}}
+\index{usunStudenta@{usunStudenta}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{usunStudenta()}{usunStudenta()}}
+{\footnotesize\ttfamily bool usun\+Studenta (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{string}]{imie,  }\item[{string}]{nazwisko }\end{DoxyParamCaption})}
+
+
+
+Funkcja usuwajaca studenta z grupy. 
+
+Usuwa studenta o podanym imieniu i nazwisku z grupy. Sprawdza takze, czy grupa ma wystarczajaca liczbe studentow (minimum 5).
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor zawierajacy wszystkie grupy studentow. \\
+\hline
+{\em imie} & Imie studenta do usuniecia. \\
+\hline
+{\em nazwisko} & Nazwisko studenta do usuniecia. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli student zostal pomyslnie usuniety, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a8039f98ab790679e9da983be7bf81f6c}\label{main_8cpp_a8039f98ab790679e9da983be7bf81f6c} 
+\index{main.cpp@{main.cpp}!wczytaj@{wczytaj}}
+\index{wczytaj@{wczytaj}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{wczytaj()}{wczytaj()}}
+{\footnotesize\ttfamily bool wczytaj (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{string}]{file\+Name }\end{DoxyParamCaption})}
+
+
+
+Funkcja wczytujaca dane z pliku tekstowego do struktur danych. 
+
+Funkcja wczytuje dane z podanego pliku tekstowego i wczytuje je do struktur danych, takich jak grupy i studenci. Sprawdza rowniez, czy plik zostal poprawnie otwarty.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor grup, do ktorego wczytane zostana dane. \\
+\hline
+{\em file\+Name} & Nazwa pliku tekstowego, z ktorego maja zostac wczytane dane. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true jesli odczytanie pliku powiodlo sie, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_acb2dae3b6f31b82695d017d08028251d}\label{main_8cpp_acb2dae3b6f31b82695d017d08028251d} 
+\index{main.cpp@{main.cpp}!wyrownajLiczbeGrup@{wyrownajLiczbeGrup}}
+\index{wyrownajLiczbeGrup@{wyrownajLiczbeGrup}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{wyrownajLiczbeGrup()}{wyrownajLiczbeGrup()}}
+{\footnotesize\ttfamily bool wyrownaj\+Liczbe\+Grup (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy }\end{DoxyParamCaption})}
+
+
+
+Funkcja wyrowujaca liczbe grup w zaleznosci od liczby studentow. 
+
+Funkcja sprawdza, czy liczba grup jest rowna maksymalnej liczbie grup, ktora moze pomiescic wszystkich studentow, czyli liczbie studentow podzielonej przez maksymalna liczbe studentow w grupie (20). Jesli liczba grup jest wieksza od maksymalnej, usuwa nadmiarowe grupy i przenosi studentow do innych grup. Jesli liczba grup jest mniejsza od maksymalnej, dodaje nowe grupy i przenosi studentow do nich lub tworzy nowe grupy, jesli wszystkie grupy sa pelne.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor grup, na ktorych przeprowadzane sa dzialania. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true, jesli operacja wyrownania liczby grup zakonczyla sie pomyslnie, w przeciwnym razie false. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a49124e4cdd41577da7dba28fd57765de}\label{main_8cpp_a49124e4cdd41577da7dba28fd57765de} 
+\index{main.cpp@{main.cpp}!wyswietl@{wyswietl}}
+\index{wyswietl@{wyswietl}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{wyswietl()}{wyswietl()}}
+{\footnotesize\ttfamily void wyswietl (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy }\end{DoxyParamCaption})}
+
+
+
+Funkcja wyswietlajaca informacje o grupach i studentach. 
+
+Funkcja wyswietla informacje o numerach grup, nazwach przedmiotow oraz imionach, nazwiskach i ocenach studentow przypisanych do kazdej grupy.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor grup, ktorych informacje zostana wyswietlone. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{main_8cpp_a1b0dc0f87d0058d41f2a31ae47a32dd5}\label{main_8cpp_a1b0dc0f87d0058d41f2a31ae47a32dd5} 
+\index{main.cpp@{main.cpp}!zapis@{zapis}}
+\index{zapis@{zapis}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{zapis()}{zapis()}}
+{\footnotesize\ttfamily bool zapis (\begin{DoxyParamCaption}\item[{vector$<$ \mbox{\hyperlink{struct_grupa}{Grupa}} $>$ \&}]{grupy,  }\item[{string}]{nazwa\+Pliku }\end{DoxyParamCaption})}
+
+
+
+Funkcja zapisujaca zmiany w grupach do pliku. 
+
+Funkcja zapisuje informacje o grupach, przedmiotach i studentach do wskazanego pliku.
+
+
+\begin{DoxyParams}{Parametry}
+{\em grupy} & Wektor grup, ktorych dane maja byc zapisane. \\
+\hline
+{\em nazwa\+Pliku} & Nazwa pliku, do ktorego maja byc zapisane dane. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+true, jesli zapis danych zakonczyl sie pomyslnie, w przeciwnym razie false. 
+\end{DoxyReturn}

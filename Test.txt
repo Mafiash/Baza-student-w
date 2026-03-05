@@ -1,0 +1,70 @@
+Grupa 1
+Elektrotechnika Fizyka ASC
+Adam Kowalski
+2 3 4 5
+4
+1 2 6
+Marcin Adamczyk
+
+2
+4
+Wojciech Laskowski
+2 6 5
+2
+1
+Iwona Majczyk
+
+3 2
+6 6 6
+Mateusz Kolec
+6 2 5
+3 2 1
+3
+Agata Makowska
+6 6 5 6 4 3 2
+4
+3 2 1
+Bartosz Kot
+6 6 5
+3 2 1
+2
+
+Grupa 2
+Elektrotechnika Fizyka ASC
+Andrzej Maszczyk
+4 2 5 4 2
+3 2 1
+3 2
+Mikolaj Tania
+4 2 5
+6 2
+6 2 4 5
+Adam Rokosz
+6 6 5
+3 5 1
+1 2 2
+Zuzanna Krzak
+6 5 5
+3 4 1
+1 4 5
+Maciej Kaczka
+6 3 5
+3 2 6
+4 6 6
+Krzysztof Piasek
+3 3 5
+6 2 5
+ 
+Monika Kozlowska
+
+6 4 5
+3 2 1
+Pawel Nowak
+1
+3 2 1
+6 6 6
+Robert Maczek
+6 6 5
+3 2 1
+4
+

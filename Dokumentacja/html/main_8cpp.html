@@ -1,0 +1,907 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.10.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Studenci: Dokumentacja pliku Desktop/Projekcik/main.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Studenci
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Wygenerowano przez Doxygen 1.10.0 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Szukaj');
+  $(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Wczytywanie...</div>
+<div class="SRStatus" id="Searching">Szukanie...</div>
+<div class="SRStatus" id="NoMatches">Brak dopasowań</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_e04ae2849dfa520b4ee2c9f7e9ff15de.html">Desktop</a></li><li class="navelem"><a class="el" href="dir_22a3820715dfa6ec02fd6b3b6202d0fe.html">Projekcik</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funkcje</a>  </div>
+  <div class="headertitle"><div class="title">Dokumentacja pliku main.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &quot;Header.h&quot;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;sstream&gt;</code><br />
+<code>#include &lt;iomanip&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;list&gt;</code><br />
+<code>#include &lt;iterator&gt;</code><br />
+<code>#include &lt;cctype&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funkcje</h2></td></tr>
+<tr class="memitem:a25e4c934fd582eb272c196a19d7cbcca" id="r_a25e4c934fd582eb272c196a19d7cbcca"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a25e4c934fd582eb272c196a19d7cbcca">odczyt</a> (int argc, char *argv[], vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy)</td></tr>
+<tr class="memdesc:a25e4c934fd582eb272c196a19d7cbcca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja odczytujaca dane z wiersza polecen.  <br /></td></tr>
+<tr class="separator:a25e4c934fd582eb272c196a19d7cbcca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8039f98ab790679e9da983be7bf81f6c" id="r_a8039f98ab790679e9da983be7bf81f6c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8039f98ab790679e9da983be7bf81f6c">wczytaj</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, string fileName)</td></tr>
+<tr class="memdesc:a8039f98ab790679e9da983be7bf81f6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja wczytujaca dane z pliku tekstowego do struktur danych.  <br /></td></tr>
+<tr class="separator:a8039f98ab790679e9da983be7bf81f6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49124e4cdd41577da7dba28fd57765de" id="r_a49124e4cdd41577da7dba28fd57765de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a49124e4cdd41577da7dba28fd57765de">wyswietl</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy)</td></tr>
+<tr class="memdesc:a49124e4cdd41577da7dba28fd57765de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja wyswietlajaca informacje o grupach i studentach.  <br /></td></tr>
+<tr class="separator:a49124e4cdd41577da7dba28fd57765de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e189fdbd3658d21446b1598fce18cef" id="r_a3e189fdbd3658d21446b1598fce18cef"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e189fdbd3658d21446b1598fce18cef">raportGrup</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, const string &amp;numerGrupy)</td></tr>
+<tr class="memdesc:a3e189fdbd3658d21446b1598fce18cef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja generujaca raport dla danej grupy na podstawie numeru grupy.  <br /></td></tr>
+<tr class="separator:a3e189fdbd3658d21446b1598fce18cef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1929e743131bdeb3ec0da31c9b1e003e" id="r_a1929e743131bdeb3ec0da31c9b1e003e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1929e743131bdeb3ec0da31c9b1e003e">porownaj</a> (const pair&lt; float, <a class="el" href="struct_student.html">Student</a> &gt; &amp;a, const pair&lt; float, <a class="el" href="struct_student.html">Student</a> &gt; &amp;b)</td></tr>
+<tr class="memdesc:a1929e743131bdeb3ec0da31c9b1e003e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja porownujaca pary (srednia ocen, student) na podstawie sredniej oceny.  <br /></td></tr>
+<tr class="separator:a1929e743131bdeb3ec0da31c9b1e003e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c8705f8d4242bffeb0e41ae9ab5136f" id="r_a5c8705f8d4242bffeb0e41ae9ab5136f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c8705f8d4242bffeb0e41ae9ab5136f">raportStudent</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, vector&lt; <a class="el" href="struct_student.html">Student</a> &gt; &amp;studenci, string imie, string nazwisko)</td></tr>
+<tr class="memdesc:a5c8705f8d4242bffeb0e41ae9ab5136f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja generujaca raport dla danego studenta na podstawie imienia i nazwiska.  <br /></td></tr>
+<tr class="separator:a5c8705f8d4242bffeb0e41ae9ab5136f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a544efee98b0691dddae0e6bcbc5f690d" id="r_a544efee98b0691dddae0e6bcbc5f690d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a544efee98b0691dddae0e6bcbc5f690d">raportPrzedmiot</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, string przedmiot)</td></tr>
+<tr class="memdesc:a544efee98b0691dddae0e6bcbc5f690d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja generujaca raport dla danego przedmiotu we wszystkich grupach.  <br /></td></tr>
+<tr class="separator:a544efee98b0691dddae0e6bcbc5f690d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83668c22ffa1069bd43ba5829e9ee964" id="r_a83668c22ffa1069bd43ba5829e9ee964"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83668c22ffa1069bd43ba5829e9ee964">dodajStudenta</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, string imie, string nazwisko, const string &amp;numerGrupy)</td></tr>
+<tr class="memdesc:a83668c22ffa1069bd43ba5829e9ee964"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dodaje nowego studenta do grupy.  <br /></td></tr>
+<tr class="separator:a83668c22ffa1069bd43ba5829e9ee964"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b300ec13999c4b9a79a2dcac223c5fd" id="r_a9b300ec13999c4b9a79a2dcac223c5fd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b300ec13999c4b9a79a2dcac223c5fd">usunStudenta</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, string imie, string nazwisko)</td></tr>
+<tr class="memdesc:a9b300ec13999c4b9a79a2dcac223c5fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja usuwajaca studenta z grupy.  <br /></td></tr>
+<tr class="separator:a9b300ec13999c4b9a79a2dcac223c5fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d6386948ed255221b32530569b915c7" id="r_a5d6386948ed255221b32530569b915c7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d6386948ed255221b32530569b915c7">dodajOcene</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, const string &amp;imie, const string &amp;nazwisko, const string &amp;przedmiot, const string &amp;ocenka)</td></tr>
+<tr class="memdesc:a5d6386948ed255221b32530569b915c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja dodajaca ocene studentowi z danego przedmiotu.  <br /></td></tr>
+<tr class="separator:a5d6386948ed255221b32530569b915c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2050b8fa71840d6f0a5b5c8e42166d32" id="r_a2050b8fa71840d6f0a5b5c8e42166d32"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2050b8fa71840d6f0a5b5c8e42166d32">usunOcene</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, string imie, string nazwisko, string przedmiot, const string &amp;ocenka)</td></tr>
+<tr class="memdesc:a2050b8fa71840d6f0a5b5c8e42166d32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja usuwajaca ocene studentowi z danego przedmiotu.  <br /></td></tr>
+<tr class="separator:a2050b8fa71840d6f0a5b5c8e42166d32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d47b14398196b2946c4ee21cd91cd5d" id="r_a7d47b14398196b2946c4ee21cd91cd5d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d47b14398196b2946c4ee21cd91cd5d">edytujOcene</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, const string &amp;imie, const string &amp;nazwisko, const string &amp;przedmiot, const string &amp;staraOcenaStr, const string &amp;nowaOcenaStr)</td></tr>
+<tr class="memdesc:a7d47b14398196b2946c4ee21cd91cd5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja edytujaca ocene studenta z danego przedmiotu.  <br /></td></tr>
+<tr class="separator:a7d47b14398196b2946c4ee21cd91cd5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7d04c1fb98ec596a03dd90e498964c8" id="r_ae7d04c1fb98ec596a03dd90e498964c8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7d04c1fb98ec596a03dd90e498964c8">przeniesStudenta</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, int nrGrupyZ, int nrGrupyDo, const string &amp;imie, const string &amp;nazwisko)</td></tr>
+<tr class="memdesc:ae7d04c1fb98ec596a03dd90e498964c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja przenoszaca studenta z jednej grupy do drugiej.  <br /></td></tr>
+<tr class="separator:ae7d04c1fb98ec596a03dd90e498964c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a492bc0c2fcd0f84c608a4e0fcbc40345" id="r_a492bc0c2fcd0f84c608a4e0fcbc40345"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a492bc0c2fcd0f84c608a4e0fcbc40345">dodajGrupe</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, const string &amp;imie, const string &amp;nazwisko, const string &amp;numerGrupyZ)</td></tr>
+<tr class="memdesc:a492bc0c2fcd0f84c608a4e0fcbc40345"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja dodajaca nowa grupe, przedmioty oraz studenta.  <br /></td></tr>
+<tr class="separator:a492bc0c2fcd0f84c608a4e0fcbc40345"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4676e6e87a8bb64680261745678b8a74" id="r_a4676e6e87a8bb64680261745678b8a74"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4676e6e87a8bb64680261745678b8a74">usunGrupe</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, const string &amp;numerGrupy)</td></tr>
+<tr class="memdesc:a4676e6e87a8bb64680261745678b8a74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja usuwajaca grupe z listy grup oraz przenoszaca studentow do innych grup.  <br /></td></tr>
+<tr class="separator:a4676e6e87a8bb64680261745678b8a74"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c39f1e751ee0bf19778b7307586c49f" id="r_a7c39f1e751ee0bf19778b7307586c49f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c39f1e751ee0bf19778b7307586c49f">operator==</a> (const <a class="el" href="struct_student.html">Student</a> &amp;s1, const <a class="el" href="struct_student.html">Student</a> &amp;s2)</td></tr>
+<tr class="memdesc:a7c39f1e751ee0bf19778b7307586c49f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja porownujaca dwa obiekty <a class="el" href="struct_student.html">Student</a>.  <br /></td></tr>
+<tr class="separator:a7c39f1e751ee0bf19778b7307586c49f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54af4c3557d307fc14f0f3a0ad946109" id="r_a54af4c3557d307fc14f0f3a0ad946109"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54af4c3557d307fc14f0f3a0ad946109">podsumowanieSemestru</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy)</td></tr>
+<tr class="memdesc:a54af4c3557d307fc14f0f3a0ad946109"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja podsumowujaca semestr, usuwajaca studentow z grupy na podstawie kryteriow.  <br /></td></tr>
+<tr class="separator:a54af4c3557d307fc14f0f3a0ad946109"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb2dae3b6f31b82695d017d08028251d" id="r_acb2dae3b6f31b82695d017d08028251d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acb2dae3b6f31b82695d017d08028251d">wyrownajLiczbeGrup</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy)</td></tr>
+<tr class="memdesc:acb2dae3b6f31b82695d017d08028251d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja wyrowujaca liczbe grup w zaleznosci od liczby studentow.  <br /></td></tr>
+<tr class="separator:acb2dae3b6f31b82695d017d08028251d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b0dc0f87d0058d41f2a31ae47a32dd5" id="r_a1b0dc0f87d0058d41f2a31ae47a32dd5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b0dc0f87d0058d41f2a31ae47a32dd5">zapis</a> (vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;grupy, string nazwaPliku)</td></tr>
+<tr class="memdesc:a1b0dc0f87d0058d41f2a31ae47a32dd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja zapisujaca zmiany w grupach do pliku.  <br /></td></tr>
+<tr class="separator:a1b0dc0f87d0058d41f2a31ae47a32dd5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ddf1224851353fc92bfbff6f499fa97" id="r_a0ddf1224851353fc92bfbff6f499fa97"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ddf1224851353fc92bfbff6f499fa97">main</a> (int argc, char *argv[])</td></tr>
+<tr class="memdesc:a0ddf1224851353fc92bfbff6f499fa97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Funkcja main zawierajaca menu.  <br /></td></tr>
+<tr class="separator:a0ddf1224851353fc92bfbff6f499fa97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Dokumentacja funkcji</h2>
+<a id="a492bc0c2fcd0f84c608a4e0fcbc40345" name="a492bc0c2fcd0f84c608a4e0fcbc40345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a492bc0c2fcd0f84c608a4e0fcbc40345">&#9670;&#160;</a></span>dodajGrupe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dodajGrupe </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>imie</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>nazwisko</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>numerGrupyZ</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja dodajaca nowa grupe, przedmioty oraz studenta. </p>
+<p>Funkcja dodaje nowa grupe o numerze kolejnym po ostatniej istniejacej grupie, jesli takowa istnieje, lub o numerze 1, jesli nie ma zadnych grup. Do nowej grupy zostaja skopiowane przedmioty z istniejacej grupy o numerze <code>numerGrupy</code>. Nastepnie dodawany jest nowy student o podanym imieniu i nazwisku.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">imie</td><td>Imie nowego studenta. </td></tr>
+    <tr><td class="paramname">nazwisko</td><td>Nazwisko nowego studenta. </td></tr>
+    <tr><td class="paramname">numerGrupy</td><td>Numer grupy, z ktorej maja byc skopiowane przedmioty do nowej grupy. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli operacja dodawania zakonczyla sie sukcesem, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a5d6386948ed255221b32530569b915c7" name="a5d6386948ed255221b32530569b915c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d6386948ed255221b32530569b915c7">&#9670;&#160;</a></span>dodajOcene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dodajOcene </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>imie</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>nazwisko</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>przedmiot</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>ocenka</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja dodajaca ocene studentowi z danego przedmiotu. </p>
+<p>Funkcja dodaje ocene studentowi o podanym imieniu i nazwisku z danego przedmiotu.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">imie</td><td>Imie studenta, ktoremu ma byc dodana ocena. </td></tr>
+    <tr><td class="paramname">nazwisko</td><td>Nazwisko studenta, ktoremu ma byc dodana ocena. </td></tr>
+    <tr><td class="paramname">przedmiot</td><td>Nazwa przedmiotu, do ktorego ma byc dodana ocena. </td></tr>
+    <tr><td class="paramname">ocenka</td><td>Ocena do dodania. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli ocena zostala pomyslnie dodana, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a83668c22ffa1069bd43ba5829e9ee964" name="a83668c22ffa1069bd43ba5829e9ee964"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83668c22ffa1069bd43ba5829e9ee964">&#9670;&#160;</a></span>dodajStudenta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dodajStudenta </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>imie</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>nazwisko</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>numerGrupy</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Dodaje nowego studenta do grupy. </p>
+<p>Funkcja dodaje nowego studenta do grupy o podanym numerze. Sprawdza, czy grupa istnieje oraz czy nie jest pelna. Jesli student o podanym imieniu i nazwisku juz istnieje w grupie, nie zostanie dodany.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor grup, do ktorego dodawany bedzie student. </td></tr>
+    <tr><td class="paramname">imie</td><td>Imie dodawanego studenta. </td></tr>
+    <tr><td class="paramname">nazwisko</td><td>Nazwisko dodawanego studenta. </td></tr>
+    <tr><td class="paramname">numerGrupy</td><td>Numer grupy, do ktorej dodawany bedzie student. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli dodanie studenta powiodlo sie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a7d47b14398196b2946c4ee21cd91cd5d" name="a7d47b14398196b2946c4ee21cd91cd5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d47b14398196b2946c4ee21cd91cd5d">&#9670;&#160;</a></span>edytujOcene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool edytujOcene </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>imie</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>nazwisko</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>przedmiot</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>staraOcenaStr</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>nowaOcenaStr</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja edytujaca ocene studenta z danego przedmiotu. </p>
+<p>Funkcja zmienia ocene studenta o podanym imieniu i nazwisku z danego przedmiotu z wartosci starej na wartosc nowa.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">imie</td><td>Imie studenta, ktorego ocena ma byc zmieniona. </td></tr>
+    <tr><td class="paramname">nazwisko</td><td>Nazwisko studenta, ktorego ocena ma byc zmieniona. </td></tr>
+    <tr><td class="paramname">przedmiot</td><td>Nazwa przedmiotu, z ktorego ma byc zmieniona ocena. </td></tr>
+    <tr><td class="paramname">staraOcenaStr</td><td>Ocena do zmiany. </td></tr>
+    <tr><td class="paramname">nowaOcenaStr</td><td>Nowa wartosc oceny. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli ocena zostala pomyslnie zmieniona, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a0ddf1224851353fc92bfbff6f499fa97" name="a0ddf1224851353fc92bfbff6f499fa97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ddf1224851353fc92bfbff6f499fa97">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>argv</em>[]</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja main zawierajaca menu. </p>
+<p>Funkcja po prawidlowym odczytaniu pliku wyswietla opcje wyboru do roznych opcji i wywoluje wybrana funkcje </p><dl class="section return"><dt>Zwraca</dt><dd>true jesli odczyt powiodl sie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a25e4c934fd582eb272c196a19d7cbcca" name="a25e4c934fd582eb272c196a19d7cbcca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25e4c934fd582eb272c196a19d7cbcca">&#9670;&#160;</a></span>odczyt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool odczyt </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>argv</em>[], </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja odczytujaca dane z wiersza polecen. </p>
+<p>Funkzja prawdza rowniez, czy plik zostal poprawnie otwarty.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">argc</td><td>Liczba argumentow wiersza polecen. </td></tr>
+    <tr><td class="paramname">argv</td><td>Tablica zawierajaca argumenty wiersza polecen. </td></tr>
+    <tr><td class="paramname">grupy</td><td>Wektor grup, do ktorego wczytane zostana dane. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli wczytanie danych powiodlo sie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a7c39f1e751ee0bf19778b7307586c49f" name="a7c39f1e751ee0bf19778b7307586c49f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c39f1e751ee0bf19778b7307586c49f">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_student.html">Student</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s1</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_student.html">Student</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s2</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja porownujaca dwa obiekty <a class="el" href="struct_student.html">Student</a>. </p>
+<p>Funkcja porownuje dwa obiekty <a class="el" href="struct_student.html">Student</a> pod katem rownosci ich pol imie i nazwisko.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s1</td><td>Pierwszy obiekt <a class="el" href="struct_student.html">Student</a> do porownania. </td></tr>
+    <tr><td class="paramname">s2</td><td>Drugi obiekt <a class="el" href="struct_student.html">Student</a> do porownania. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli obiekty sa identyczne pod wzgledem imienia i nazwiska, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a54af4c3557d307fc14f0f3a0ad946109" name="a54af4c3557d307fc14f0f3a0ad946109"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54af4c3557d307fc14f0f3a0ad946109">&#9670;&#160;</a></span>podsumowanieSemestru()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool podsumowanieSemestru </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja podsumowujaca semestr, usuwajaca studentow z grupy na podstawie kryteriow. </p>
+<p>Funkcja iteruje przez wszystkie grupy w wektorze grup, analizujac oceny studentow. Jesli student nie ma ocen z danego przedmiotu lub jego srednia ocen jest mniejsza niz 3.0, zostaje usuniety z grupy.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor grup, ktorych semestr ma zostac podsumowany. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>Zwraca true, jesli operacja zakonczyla sie sukcesem, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a1929e743131bdeb3ec0da31c9b1e003e" name="a1929e743131bdeb3ec0da31c9b1e003e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1929e743131bdeb3ec0da31c9b1e003e">&#9670;&#160;</a></span>porownaj()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool porownaj </td>
+          <td>(</td>
+          <td class="paramtype">const pair&lt; float, <a class="el" href="struct_student.html">Student</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const pair&lt; float, <a class="el" href="struct_student.html">Student</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja porownujaca pary (srednia ocen, student) na podstawie sredniej oceny. </p>
+<p>Porownuje dwie pary na podstawie sredniej oceny.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>Pierwsza para do porownania. </td></tr>
+    <tr><td class="paramname">b</td><td>Druga para do porownania. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli srednia ocena pary 'a' jest wieksza niz srednia ocena pary 'b', w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="ae7d04c1fb98ec596a03dd90e498964c8" name="ae7d04c1fb98ec596a03dd90e498964c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7d04c1fb98ec596a03dd90e498964c8">&#9670;&#160;</a></span>przeniesStudenta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void przeniesStudenta </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nrGrupyZ</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nrGrupyDo</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>imie</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>nazwisko</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja przenoszaca studenta z jednej grupy do drugiej. </p>
+<p>Funkcja przenosi studenta o podanym imieniu i nazwisku z jednej grupy o numerze <code>nrGrupyZ</code> do drugiej grupy o numerze <code>nrGrupyDo</code>.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">nrGrupyZ</td><td>Numer grupy, z ktorej ma byc przeniesiony student. </td></tr>
+    <tr><td class="paramname">nrGrupyDo</td><td>Numer grupy, do ktorej ma byc przeniesiony student. </td></tr>
+    <tr><td class="paramname">imie</td><td>Imie studenta do przeniesienia. </td></tr>
+    <tr><td class="paramname">nazwisko</td><td>Nazwisko studenta do przeniesienia. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3e189fdbd3658d21446b1598fce18cef" name="a3e189fdbd3658d21446b1598fce18cef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e189fdbd3658d21446b1598fce18cef">&#9670;&#160;</a></span>raportGrup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool raportGrup </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>numerGrupy</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja generujaca raport dla danej grupy na podstawie numeru grupy. </p>
+<p>Funkcja generuje raport zawierajacy informacje o liczbie studentow w grupie, srednich ocenach z przedmiotow w grupie, srednich ocenach studentow w grupie oraz studentcie z najwyzsza srednia ocen.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor grup, w ktorym bedzie wyszukiwana grupa do wygenerowania raportu. </td></tr>
+    <tr><td class="paramname">numerGrupy</td><td>Numer grupy, dla ktorej ma zostac wygenerowany raport. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>Wartosc true, jesli raport zostal wygenerowany poprawnie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a544efee98b0691dddae0e6bcbc5f690d" name="a544efee98b0691dddae0e6bcbc5f690d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a544efee98b0691dddae0e6bcbc5f690d">&#9670;&#160;</a></span>raportPrzedmiot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool raportPrzedmiot </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>przedmiot</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja generujaca raport dla danego przedmiotu we wszystkich grupach. </p>
+<p>Generuje raport zawierajacy informacje o danym przedmiocie w kazdej z grup: numer grupy, srednia ocen, maksymalna ocene oraz minimalna ocene. Oblicza rowniez srednia ocen ogolna z danego przedmiotu.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">przedmiot</td><td>Nazwa przedmiotu, dla ktorego ma zostac wygenerowany raport. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli raport zostal wygenerowany pomyslnie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a5c8705f8d4242bffeb0e41ae9ab5136f" name="a5c8705f8d4242bffeb0e41ae9ab5136f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c8705f8d4242bffeb0e41ae9ab5136f">&#9670;&#160;</a></span>raportStudent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool raportStudent </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_student.html">Student</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>studenci</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>imie</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>nazwisko</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja generujaca raport dla danego studenta na podstawie imienia i nazwiska. </p>
+<p>Generuje raport zawierajacy informacje o studencie: imie, nazwisko, numer grupy, oceny z poszczegolnych przedmiotow, srednia ocen studenta oraz jego pozycje w grupie pod wzgledem sredniej oceny.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">studenci</td><td>Wektor zawierajacy wszystkich studentow. </td></tr>
+    <tr><td class="paramname">imie</td><td>Imie studenta. </td></tr>
+    <tr><td class="paramname">nazwisko</td><td>Nazwisko studenta. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli raport zostal wygenerowany pomyslnie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a4676e6e87a8bb64680261745678b8a74" name="a4676e6e87a8bb64680261745678b8a74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4676e6e87a8bb64680261745678b8a74">&#9670;&#160;</a></span>usunGrupe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool usunGrupe </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>numerGrupy</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja usuwajaca grupe z listy grup oraz przenoszaca studentow do innych grup. </p>
+<p>Funkcja usuwa grupe o numerze podanym przez uzytkownika z listy grup. Nastepnie przenosi wszystkich studentow z usunietej grupy do innych grup, ktore maja dostepne miejsca.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">numerGrupy</td><td>Numer grupy, ktora uzytkownik chce usunac. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli operacja usuwania zakonczyla sie sukcesem, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a2050b8fa71840d6f0a5b5c8e42166d32" name="a2050b8fa71840d6f0a5b5c8e42166d32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2050b8fa71840d6f0a5b5c8e42166d32">&#9670;&#160;</a></span>usunOcene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool usunOcene </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>imie</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>nazwisko</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>przedmiot</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>ocenka</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja usuwajaca ocene studentowi z danego przedmiotu. </p>
+<p>Funkcja usuwa ocene studentowi o podanym imieniu i nazwisku z danego przedmiotu.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">imie</td><td>Imie studenta, ktorego ocena ma byc usunieta. </td></tr>
+    <tr><td class="paramname">nazwisko</td><td>Nazwisko studenta, ktorego ocena ma byc usunieta. </td></tr>
+    <tr><td class="paramname">przedmiot</td><td>Nazwa przedmiotu, z ktorego ma byc usunieta ocena. </td></tr>
+    <tr><td class="paramname">ocenka</td><td>Ocena do usuniecia. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli ocena zostala pomyslnie usunieta, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a9b300ec13999c4b9a79a2dcac223c5fd" name="a9b300ec13999c4b9a79a2dcac223c5fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b300ec13999c4b9a79a2dcac223c5fd">&#9670;&#160;</a></span>usunStudenta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool usunStudenta </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>imie</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>nazwisko</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja usuwajaca studenta z grupy. </p>
+<p>Usuwa studenta o podanym imieniu i nazwisku z grupy. Sprawdza takze, czy grupa ma wystarczajaca liczbe studentow (minimum 5).</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor zawierajacy wszystkie grupy studentow. </td></tr>
+    <tr><td class="paramname">imie</td><td>Imie studenta do usuniecia. </td></tr>
+    <tr><td class="paramname">nazwisko</td><td>Nazwisko studenta do usuniecia. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli student zostal pomyslnie usuniety, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a8039f98ab790679e9da983be7bf81f6c" name="a8039f98ab790679e9da983be7bf81f6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8039f98ab790679e9da983be7bf81f6c">&#9670;&#160;</a></span>wczytaj()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool wczytaj </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>fileName</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja wczytujaca dane z pliku tekstowego do struktur danych. </p>
+<p>Funkcja wczytuje dane z podanego pliku tekstowego i wczytuje je do struktur danych, takich jak grupy i studenci. Sprawdza rowniez, czy plik zostal poprawnie otwarty.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor grup, do ktorego wczytane zostana dane. </td></tr>
+    <tr><td class="paramname">fileName</td><td>Nazwa pliku tekstowego, z ktorego maja zostac wczytane dane. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true jesli odczytanie pliku powiodlo sie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="acb2dae3b6f31b82695d017d08028251d" name="acb2dae3b6f31b82695d017d08028251d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb2dae3b6f31b82695d017d08028251d">&#9670;&#160;</a></span>wyrownajLiczbeGrup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool wyrownajLiczbeGrup </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja wyrowujaca liczbe grup w zaleznosci od liczby studentow. </p>
+<p>Funkcja sprawdza, czy liczba grup jest rowna maksymalnej liczbie grup, ktora moze pomiescic wszystkich studentow, czyli liczbie studentow podzielonej przez maksymalna liczbe studentow w grupie (20). Jesli liczba grup jest wieksza od maksymalnej, usuwa nadmiarowe grupy i przenosi studentow do innych grup. Jesli liczba grup jest mniejsza od maksymalnej, dodaje nowe grupy i przenosi studentow do nich lub tworzy nowe grupy, jesli wszystkie grupy sa pelne.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor grup, na ktorych przeprowadzane sa dzialania. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true, jesli operacja wyrownania liczby grup zakonczyla sie pomyslnie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+<a id="a49124e4cdd41577da7dba28fd57765de" name="a49124e4cdd41577da7dba28fd57765de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49124e4cdd41577da7dba28fd57765de">&#9670;&#160;</a></span>wyswietl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void wyswietl </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja wyswietlajaca informacje o grupach i studentach. </p>
+<p>Funkcja wyswietla informacje o numerach grup, nazwach przedmiotow oraz imionach, nazwiskach i ocenach studentow przypisanych do kazdej grupy.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor grup, ktorych informacje zostana wyswietlone. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1b0dc0f87d0058d41f2a31ae47a32dd5" name="a1b0dc0f87d0058d41f2a31ae47a32dd5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b0dc0f87d0058d41f2a31ae47a32dd5">&#9670;&#160;</a></span>zapis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool zapis </td>
+          <td>(</td>
+          <td class="paramtype">vector&lt; <a class="el" href="struct_grupa.html">Grupa</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>grupy</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>nazwaPliku</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Funkcja zapisujaca zmiany w grupach do pliku. </p>
+<p>Funkcja zapisuje informacje o grupach, przedmiotach i studentach do wskazanego pliku.</p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">grupy</td><td>Wektor grup, ktorych dane maja byc zapisane. </td></tr>
+    <tr><td class="paramname">nazwaPliku</td><td>Nazwa pliku, do ktorego maja byc zapisane dane. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true, jesli zapis danych zakonczyl sie pomyslnie, w przeciwnym razie false. </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Wygenerowano przez&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.10.0
+</small></address>
+</body>
+</html>

@@ -1,0 +1,77 @@
+\doxysection{Header.\+h}
+\hypertarget{_header_8h_source}{}\label{_header_8h_source}\index{Desktop/Projekcik/Header.h@{Desktop/Projekcik/Header.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ HEADER\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ HEADER\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{00008\ \textcolor{comment}{//\ Struktura\ reprezentujaca\ studenta}}
+\DoxyCodeLine{00009\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_student}{Student}}\ }
+\DoxyCodeLine{00010\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordtype}{string}\ imie;\ \ \ \ \textcolor{comment}{//Imie\ studenta}}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordtype}{string}\ nazwisko;\ \ \ \ \textcolor{comment}{//Nazwisko\ studenta}}
+\DoxyCodeLine{00013\ \ \ \ \ vector<vector<int>\ >oceny;\ \ \textcolor{comment}{//Wektor\ przechowujacy\ oceny\ studenta}}
+\DoxyCodeLine{00014\ \};}
+\DoxyCodeLine{00015\ \textcolor{comment}{//\ Struktura\ reprezentujaca\ grupe\ studentow}}
+\DoxyCodeLine{00016\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_grupa}{Grupa}}\ }
+\DoxyCodeLine{00017\ \{}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{int}\ numer\_grupy;\ \ \ \ \textcolor{comment}{//\ Numer\ grupy\ \ }}
+\DoxyCodeLine{00019\ \ \ \ \ vector<Student>\ studenci;\ \ \ \textcolor{comment}{//\ Wektor\ przechowujacy\ studentow\ w\ grupie}}
+\DoxyCodeLine{00020\ \ \ \ \ vector<string>\ przedmioty;\ \ \textcolor{comment}{//\ Wektor\ przechowujacy\ przedmioty\ w\ grupie\ }}
+\DoxyCodeLine{00021\ \};}
+\DoxyCodeLine{00022\ \textcolor{comment}{//\ Struktura\ reprezentujaca\ raport\ studenta}}
+\DoxyCodeLine{00023\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structstud_raport}{studRaport}}}
+\DoxyCodeLine{00024\ \{}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{float}\ srednia;\ \ \textcolor{comment}{//\ Srednia\ ocen\ studenta}}
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{struct_student}{Student}}\ student;\ \textcolor{comment}{//\ Informacje\ o\ studencie}}
+\DoxyCodeLine{00027\ \};}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00040\ \textcolor{keywordtype}{bool}\ odczyt(\textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}*\ argv[],\ vector<Grupa>\&\ grupy);}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00052\ \ \textcolor{keywordtype}{bool}\ wczytaj(vector<Grupa>\&\ grupy,\ \textcolor{keywordtype}{string}\ fileName);}
+\DoxyCodeLine{00053\ \ }
+\DoxyCodeLine{00062\ \textcolor{keywordtype}{void}\ wyswietl(vector<Grupa>\&\ grupy);}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00075\ \textcolor{keywordtype}{bool}\ raportGrup(vector<Grupa>\&\ grupy,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ numerGrupy);}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00086\ \textcolor{keywordtype}{bool}\ porownaj(\textcolor{keyword}{const}\ pair<float,\ Student>\&\ a,\ \textcolor{keyword}{const}\ pair<float,\ Student>\&\ b);}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00100\ \textcolor{keywordtype}{bool}\ raportStudent(vector<Grupa>\&\ grupy,\ vector<Student>\&\ studenci,\ \textcolor{keywordtype}{string}\ imie,\ \textcolor{keywordtype}{string}\ nazwisko);}
+\DoxyCodeLine{00101\ }
+\DoxyCodeLine{00113\ \textcolor{keywordtype}{bool}\ raportPrzedmiot(vector<Grupa>\&\ grupy,\ \textcolor{keywordtype}{string}\ przedmiot);}
+\DoxyCodeLine{00114\ }
+\DoxyCodeLine{00115\ \textcolor{comment}{//\ Deklaracja\ funkcji\ dodajStudenta\ wraz\ z\ dokumentacja}}
+\DoxyCodeLine{00130\ \textcolor{keywordtype}{bool}\ dodajStudenta(vector<Grupa>\&\ grupy,\ \textcolor{keywordtype}{string}\ imie,\ \textcolor{keywordtype}{string}\ nazwisko,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ numerGrupy);}
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00143\ \ \textcolor{keywordtype}{bool}\ usunStudenta(vector<Grupa>\&\ grupy,\ \textcolor{keywordtype}{string}\ imie,\ \textcolor{keywordtype}{string}\ nazwisko);}
+\DoxyCodeLine{00144\ \ }
+\DoxyCodeLine{00157\ \textcolor{keywordtype}{bool}\ dodajOcene(vector<Grupa>\&\ grupy,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ imie,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ nazwisko,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ przedmiot,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ ocenka);}
+\DoxyCodeLine{00158\ }
+\DoxyCodeLine{00171\ \textcolor{keywordtype}{bool}\ usunOcene(vector<Grupa>\&\ grupy,\ \textcolor{keywordtype}{string}\ imie,\ \textcolor{keywordtype}{string}\ nazwisko,\ \textcolor{keywordtype}{string}\ przedmiot,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ ocenka);}
+\DoxyCodeLine{00172\ }
+\DoxyCodeLine{00187\ \textcolor{keywordtype}{bool}\ edytujOcene(vector<Grupa>\&\ grupy,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ imie,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ nazwisko,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ przedmiot,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ staraOcenaStr,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ nowaOcenaStr);}
+\DoxyCodeLine{00188\ }
+\DoxyCodeLine{00201\ \textcolor{keywordtype}{void}\ przeniesStudenta(vector<Grupa>\&\ grupy,\ \textcolor{keywordtype}{int}\ nrGrupyZ,\ \textcolor{keywordtype}{int}\ nrGrupyDo,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ imie,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ nazwisko);}
+\DoxyCodeLine{00202\ }
+\DoxyCodeLine{00217\ \textcolor{keywordtype}{bool}\ dodajGrupe(vector<Grupa>\&\ grupy,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ imie,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ nazwisko,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ numerGrupyZ);}
+\DoxyCodeLine{00218\ }
+\DoxyCodeLine{00229\ \textcolor{keywordtype}{bool}\ usunGrupe(vector<Grupa>\&\ grupy,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ numerGrupy);}
+\DoxyCodeLine{00230\ }
+\DoxyCodeLine{00240\ \textcolor{keywordtype}{bool}\ operator==(\textcolor{keyword}{const}\ \mbox{\hyperlink{struct_student}{Student}}\&\ s1,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{struct_student}{Student}}\&\ s2);}
+\DoxyCodeLine{00241\ }
+\DoxyCodeLine{00252\ \ \textcolor{keywordtype}{bool}\ podsumowanieSemestru(vector<Grupa>\&\ grupy);}
+\DoxyCodeLine{00253\ \ }
+\DoxyCodeLine{00266\ \textcolor{keywordtype}{bool}\ wyrownajLiczbeGrup(vector<Grupa>\&\ grupy);}
+\DoxyCodeLine{00267\ }
+\DoxyCodeLine{00277\ \textcolor{keywordtype}{bool}\ zapis(vector<Grupa>\&\ grupy,\ \textcolor{keywordtype}{string}\ nazwaPliku);}
+\DoxyCodeLine{00278\ }
+\DoxyCodeLine{00285\ \textcolor{keywordtype}{int}\ main(\textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}*\ argv[]);}
+\DoxyCodeLine{00286\ }
+\DoxyCodeLine{00287\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ HEADER\_H}}
+
+\end{DoxyCode}

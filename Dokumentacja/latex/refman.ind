@@ -1,0 +1,100 @@
+\begin{theindex}
+
+  \item {Desktop/Projekcik/Header.h}, \hyperpage{7}
+  \item {Desktop/Projekcik/main.cpp}, \hyperpage{8}
+  \item {dodajGrupe}
+    \subitem {main.cpp}, \hyperpage{9}
+  \item {dodajOcene}
+    \subitem {main.cpp}, \hyperpage{10}
+  \item {dodajStudenta}
+    \subitem {main.cpp}, \hyperpage{10}
+
+  \indexspace
+
+  \item {edytujOcene}
+    \subitem {main.cpp}, \hyperpage{11}
+
+  \indexspace
+
+  \item {Grupa}, \hyperpage{5}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{11}
+  \item {main.cpp}
+    \subitem {dodajGrupe}, \hyperpage{9}
+    \subitem {dodajOcene}, \hyperpage{10}
+    \subitem {dodajStudenta}, \hyperpage{10}
+    \subitem {edytujOcene}, \hyperpage{11}
+    \subitem {main}, \hyperpage{11}
+    \subitem {odczyt}, \hyperpage{11}
+    \subitem {operator==}, \hyperpage{12}
+    \subitem {podsumowanieSemestru}, \hyperpage{12}
+    \subitem {porownaj}, \hyperpage{12}
+    \subitem {przeniesStudenta}, \hyperpage{13}
+    \subitem {raportGrup}, \hyperpage{13}
+    \subitem {raportPrzedmiot}, \hyperpage{14}
+    \subitem {raportStudent}, \hyperpage{14}
+    \subitem {usunGrupe}, \hyperpage{15}
+    \subitem {usunOcene}, \hyperpage{15}
+    \subitem {usunStudenta}, \hyperpage{15}
+    \subitem {wczytaj}, \hyperpage{16}
+    \subitem {wyrownajLiczbeGrup}, \hyperpage{16}
+    \subitem {wyswietl}, \hyperpage{17}
+    \subitem {zapis}, \hyperpage{17}
+
+  \indexspace
+
+  \item {odczyt}
+    \subitem {main.cpp}, \hyperpage{11}
+  \item {operator==}
+    \subitem {main.cpp}, \hyperpage{12}
+
+  \indexspace
+
+  \item {podsumowanieSemestru}
+    \subitem {main.cpp}, \hyperpage{12}
+  \item {porownaj}
+    \subitem {main.cpp}, \hyperpage{12}
+  \item {przeniesStudenta}
+    \subitem {main.cpp}, \hyperpage{13}
+
+  \indexspace
+
+  \item {raportGrup}
+    \subitem {main.cpp}, \hyperpage{13}
+  \item {raportPrzedmiot}
+    \subitem {main.cpp}, \hyperpage{14}
+  \item {raportStudent}
+    \subitem {main.cpp}, \hyperpage{14}
+
+  \indexspace
+
+  \item {Student}, \hyperpage{5}
+  \item {studRaport}, \hyperpage{5}
+
+  \indexspace
+
+  \item {usunGrupe}
+    \subitem {main.cpp}, \hyperpage{15}
+  \item {usunOcene}
+    \subitem {main.cpp}, \hyperpage{15}
+  \item {usunStudenta}
+    \subitem {main.cpp}, \hyperpage{15}
+
+  \indexspace
+
+  \item {wczytaj}
+    \subitem {main.cpp}, \hyperpage{16}
+  \item {wyrownajLiczbeGrup}
+    \subitem {main.cpp}, \hyperpage{16}
+  \item {wyswietl}
+    \subitem {main.cpp}, \hyperpage{17}
+
+  \indexspace
+
+  \item {zapis}
+    \subitem {main.cpp}, \hyperpage{17}
+
+\end{theindex}
